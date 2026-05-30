@@ -1,0 +1,6 @@
+{
+  "name": "المعلم الآلي",
+  "description": "مساعد المعلم الذكي - منصة توليد الجذاذات التربوية والدروس والتمارين والفروض والخطاطات الذهنية لجميع مستويات التعليم الابتدائي بالمغرب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
